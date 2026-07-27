@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Backend</title>
+</head>
+<body>
+    <h1>Resume Submission</h1>
+    <form method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" required><br><br>
+
+        <label>Summary:</label><br>
+        <textarea name="summary" required></textarea><br><br>
+
+        <label>Skills (comma separated):</label><br>
+        <input type="text" name="skills" required><br><br>
+
+        <label>Experience:</label><br>
+        <textarea name="experience" required></textarea><br><br>
+
+        <label>Education:</label><br>
+        <textarea name="education" required></textarea><br><br>
+
+        <button type="submit">Save Resume</button>
+    </form>
+</body>
+</html>
